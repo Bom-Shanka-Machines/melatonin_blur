@@ -1,7 +1,8 @@
 #pragma once
 
-#pragma once
+#ifndef JUCE_GUI_BASICS_H_INCLUDED
 #include "juce_gui_basics/juce_gui_basics.h"
+#endif
 #include "melatonin_vector/melatonin_vector.h"
 #include "melatonin_vector/melatonin/utilities.h"
 

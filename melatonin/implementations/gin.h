@@ -37,7 +37,9 @@ Excerpted for testing, benchmarking, and use of rgba algo on windows
 
 #pragma once
 
+#ifndef JUCE_GRAPHICS_H_INCLUDED
 #include "juce_graphics/juce_graphics.h"
+#endif
 
 namespace melatonin::stackBlur
 {

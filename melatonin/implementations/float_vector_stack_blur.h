@@ -1,6 +1,10 @@
 #pragma once
+#ifndef JUCE_DSP_H_INCLUDED
 #include "juce_dsp/juce_dsp.h"
+#endif
+#ifndef JUCE_GRAPHICS_H_INCLUDED
 #include "juce_graphics/juce_graphics.h"
+#endif
 
 /*
  * This implementation could be improved.

@@ -1,6 +1,8 @@
 #pragma once
 #include "Accelerate/Accelerate.h"
+#ifndef JUCE_GUI_BASICS_H_INCLUDED
 #include "juce_gui_basics/juce_gui_basics.h"
+#endif
 
 namespace melatonin::blur
 {

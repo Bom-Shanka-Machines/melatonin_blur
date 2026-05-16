@@ -1,6 +1,8 @@
 #include "rendered_single_channel_shadow.h"
 #include "implementations.h"
+#ifndef JUCE_GUI_BASICS_H_INCLUDED
 #include "juce_gui_basics/juce_gui_basics.h"
+#endif
 
 namespace melatonin::internal
 {
